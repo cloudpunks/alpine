@@ -1,4 +1,4 @@
-FROM alpine:edge@sha256:5c9dd563b5462089d9c14308a927db48ac6e6a57cfc1827021406f90817d7232
+FROM alpine:edge@sha256:2dea97a48e36f00d50cb2bb9dda99384da355affd1e2041e85dcf20321d9cc83
 
 ENV TERM=xterm
 
